@@ -7,3 +7,7 @@
 
 ## Request Headers
 Every SDK request requires `X-Partner-Id` and `Authorization: Bearer <token>`headers.
+
+
+## Error Handling & Retries
+See [Exponential Backoff & Retry Policy](./retry-backoff.md) for automatic retry status codes and timeout windows
